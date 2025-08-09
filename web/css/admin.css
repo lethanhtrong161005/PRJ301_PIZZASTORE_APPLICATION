@@ -1,0 +1,83 @@
+main h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    margin-top: 30px;
+}
+#pizzaTableBody tr td {
+    vertical-align: middle;
+}
+
+th, td {
+    padding: 15px !important;
+}
+
+#createNewBtn {
+    background-color: #74B666 !important;
+    color: #fff !important;
+    border: none;
+}
+#createNewBtn:hover, #createNewBtn:focus {
+    background-color: #5fa04f !important;
+    color: #fff !important;
+}
+
+.bg-content {
+    background: #F3F6F9;
+    min-height: 70vh;
+    padding-bottom: 40px;
+}
+
+.bg-content table,
+.bg-content thead,
+.bg-content tbody,
+.bg-content tr,
+.bg-content th,
+.bg-content td {
+    background: #F3F6F9 !important;
+}
+
+/* Nút trong bảng Product */
+.action-btns .btn {
+    min-width: 60px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.action-btns .btn-info {
+    background-color: #2B49C2 !important;
+    border: none;
+}
+.action-btns .btn-info:hover, .action-btns .btn-info:focus {
+    background-color: #1d357e !important;
+}
+
+@media (max-width: 768px) {
+    main, .bg-content {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+    .table th, .table td {
+        font-size: 0.98rem;
+        padding: 8px !important;
+    }
+    #createNewBtn, .action-btns .btn {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+    h1 {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .table th, .table td {
+        font-size: 0.9rem;
+        padding: 6px !important;
+    }
+    #createNewBtn, .action-btns .btn {
+        font-size: 0.95rem;
+        padding: 7px 10px;
+    }
+    h1 {
+        font-size: 1.1rem;
+    }
+} 

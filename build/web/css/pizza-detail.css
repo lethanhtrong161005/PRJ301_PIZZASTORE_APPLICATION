@@ -1,0 +1,51 @@
+/* Style riêng cho trang pizza detail */
+.bg-content {
+    background: #F3F6F9;
+}
+.pizza-img-detail {
+    max-height: 320px;
+    border: 3px solid #e0e0e0;
+    background: #fff;
+    box-shadow: 0 4px 24px rgba(43,73,194,0.08);
+    margin-bottom: 16px;
+}
+.table th {
+    width: 180px;
+    color: #2B49C2;
+    font-weight: 600;
+    vertical-align: middle;
+}
+.card-title {
+    font-size: 2rem;
+}
+@media (max-width: 768px) {
+    .pizza-img-detail {
+        max-height: 180px;
+    }
+    .card-title, h1 {
+        font-size: 1.3rem;
+    }
+    .table th {
+        width: 120px;
+        font-size: 0.98rem;
+    }
+    .table td {
+        font-size: 0.98rem;
+    }
+    main, .bg-content {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+}
+@media (max-width: 480px) {
+    .pizza-img-detail {
+        max-height: 100px;
+    }
+    .card-title, h1 {
+        font-size: 1.1rem;
+    }
+    .table th, .table td {
+        font-size: 0.9rem;
+        padding: 6px !important;
+    }
+} 

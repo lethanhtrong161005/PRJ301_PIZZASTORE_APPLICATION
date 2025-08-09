@@ -1,0 +1,80 @@
+.status-select {
+    min-width: 120px;
+    font-weight: bold;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Color text + border for each status */
+.status-pending {
+    color: #ffc107;
+    border: 1px solid #ffc107;
+    background-color: #fffbea;
+}
+
+.status-confirmed {
+    color: #17a2b8;
+    border: 1px solid #17a2b8;
+    background-color: #e6f7fb;
+}
+
+.status-shipped {
+    color: #28a745;
+    border: 1px solid #28a745;
+    background-color: #eafaf0;
+}
+
+.status-delivered {
+    color: #28a745;
+    border: 1px solid #28a745;
+    background-color: #eafaf0;
+}
+
+.status-cancelled {
+    color: #dc3545;
+    border: 1px solid #dc3545;
+    background-color: #fbeaea;
+}
+
+.status-failed {
+    color: #6c757d;
+    border: 1px solid #6c757d;
+    background-color: #f1f1f1;
+}
+
+/* Hover effect */
+.status-select:hover {
+    opacity: 0.95;
+    cursor: pointer;
+}
+
+/* Other table styling */
+#ordersTable th {
+    background: #343a40;
+    color: #fff;
+    border-color: #454d55;
+}
+
+#ordersTable tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+.search-card {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.table-responsive {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}

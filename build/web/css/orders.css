@@ -1,0 +1,31 @@
+/* Orders Page Styles */
+#ordersTable th, #ordersTable td {
+    vertical-align: middle;
+}
+#ordersTable th {
+    background: #f44336;
+    color: #fff;
+}
+#ordersTable tbody tr:hover {
+    background: #ffe0e0;
+}
+.details-btn {
+    background: #d32f2f;
+    color: #fff;
+    border: none;
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 0.95rem;
+}
+.details-btn:hover {
+    background: #b71c1c;
+}
+.modal-title {
+    color: #d32f2f;
+    font-weight: bold;
+}
+#orderDetailContent table th, #orderDetailContent table td {
+    vertical-align: middle;
+} 

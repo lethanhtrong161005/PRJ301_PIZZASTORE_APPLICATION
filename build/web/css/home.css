@@ -1,0 +1,96 @@
+/* Style riêng cho trang home */
+.bg-content {
+    background: #F3F6F9;
+}
+.pizza-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(43,73,194,0.07);
+    transition: transform 0.18s, box-shadow 0.18s;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.pizza-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 32px rgba(43,73,194,0.13);
+    border-color: #2B49C2;
+}
+.pizza-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 1px solid #e0e0e0;
+}
+.pizza-title {
+    color: #2B49C2;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+.pizza-price {
+    color: #222;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+.pizza-category {
+    font-weight: 600;
+    color: #444;
+}
+.pizza-desc {
+    color: #555;
+    font-size: 0.98rem;
+    margin-bottom: 1rem;
+}
+.add-pizza-btn {
+    background: #4477B3 !important;
+    color: #fff !important;
+    border: none;
+    border-radius: 4px;
+    min-width: 50px;
+    width: auto;
+    margin-top: 8px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: auto;
+    font-weight: 500;
+    transition: background 0.18s;
+    padding: 8px 22px;
+    font-size: 0.95rem;
+    display: block;
+    text-align: left;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.add-pizza-btn:hover, .add-pizza-btn:focus {
+    background: #2B49C2 !important;
+    color: #fff !important;
+}
+@media (max-width: 768px) {
+    .pizza-img {
+        height: 140px;
+    }
+    .pizza-card {
+        min-height: 340px;
+    }
+    .add-pizza-btn {
+        min-width: 70px;
+        font-size: 0.98rem;
+        padding: 5px 10px;
+    }
+}
+@media (max-width: 480px) {
+    .pizza-img {
+        height: 100px;
+    }
+    .pizza-card {
+        min-height: 260px;
+    }
+    .add-pizza-btn {
+        min-width: 60px;
+        font-size: 0.95rem;
+        padding: 4px 8px;
+    }
+} 

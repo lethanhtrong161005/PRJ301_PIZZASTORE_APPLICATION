@@ -1,0 +1,26 @@
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    body {
+        margin: 0;
+        font-size: 12pt;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th, td {
+        border: 1px solid #000;
+        padding: 6px;
+    }
+
+    .card, .container {
+        border: none !important;
+        box-shadow: none !important;
+    }
+}

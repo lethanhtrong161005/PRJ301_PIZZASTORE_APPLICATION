@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to PizzaStore</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            padding: 40px 30px;
+            text-align: center;
+            color: white;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .header .pizza-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .content {
+            padding: 40px 30px;
+        }
+        .welcome-message {
+            background: linear-gradient(135deg, #fff5f0 0%, #fff9f0 100%);
+            border-left: 4px solid #ff6b35;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .welcome-message h2 {
+            color: #ff6b35;
+            margin: 0 0 15px 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        .welcome-message p {
+            margin: 0 0 15px 0;
+            color: #555;
+            font-size: 16px;
+        }
+        .features {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        .features h3 {
+            color: #333;
+            margin: 0 0 20px 0;
+            font-size: 20px;
+            font-weight: 600;
+        }
+        .features ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .features li {
+            margin-bottom: 12px;
+            color: #555;
+            font-size: 16px;
+            position: relative;
+        }
+        .features li::before {
+            content: "🍕";
+            position: absolute;
+            left: -25px;
+            top: 0;
+        }
+        .cta-section {
+            text-align: center;
+            margin: 30px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            border-radius: 10px;
+            color: white;
+        }
+        .cta-section h3 {
+            margin: 0 0 15px 0;
+            font-size: 22px;
+            font-weight: 600;
+        }
+        .cta-section p {
+            margin: 0;
+            font-size: 16px;
+            opacity: 0.95;
+        }
+        .footer {
+            background-color: #2c3e50;
+            color: #bdc3c7;
+            padding: 25px 30px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .footer p {
+            margin: 5px 0;
+        }
+        .social-links {
+            margin: 20px 0;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 0 10px;
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #ddd, transparent);
+            margin: 30px 0;
+        }
+        .highlight {
+            color: #ff6b35;
+            font-weight: 600;
+        }
+        .emoji {
+            font-size: 20px;
+            margin: 0 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="header">
+            <span class="pizza-icon">🍕</span>
+            <h1>Welcome to PizzaStore!</h1>
+        </div>
+        
+        <div class="content">
+            <div class="welcome-message">
+                <h2>Hello <span class="highlight">${fullName}</span>! 👋</h2>
+                <p>Thank you for joining the <strong>PizzaStore</strong> family! We're absolutely thrilled to have you on board.</p>
+            </div>
+            
+            <div class="features">
+                <h3>🎉 What's waiting for you:</h3>
+                <ul>
+                    <li><strong>Order Online:</strong> Browse our delicious menu and place orders with just a few clicks</li>
+                    <li><strong>Exclusive Deals:</strong> Get access to special discounts and promotions only for our members</li>
+                    <li><strong>Real-time Tracking:</strong> Follow your pizza from oven to doorstep in real-time</li>
+                    <li><strong>Rewards Program:</strong> Earn points with every order and unlock amazing rewards</li>
+                    <li><strong>24/7 Support:</strong> Our friendly team is always here to help you</li>
+                </ul>
+            </div>
+            
+            <div class="cta-section">
+                <h3>Ready to Order? 🚀</h3>
+                <p>Your first order is just a click away! Start exploring our menu now.</p>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <p style="text-align: center; color: #666; font-size: 16px;">
+                <span class="emoji">💬</span> Have questions or feedback? We'd love to hear from you!<br>
+                Reply to this email or contact our support team anytime.
+            </p>
+            
+            <p style="text-align: center; color: #ff6b35; font-size: 18px; font-weight: 600; margin-top: 25px;">
+                Happy ordering! <span class="emoji">🍕</span> <span class="emoji">😋</span>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p><strong>PizzaStore Team</strong></p>
+            <div class="social-links">
+                <a href="#">📧 Email Support</a> | 
+                <a href="#">📞 Call Us</a> | 
+                <a href="#">💬 Live Chat</a>
+            </div>
+            <p style="font-size: 12px; margin-top: 20px; color: #95a5a6;">
+                This is an automated message from PizzaStore. Please do not reply directly to this email.<br>
+                To unsubscribe, please contact our support team.
+            </p>
+        </div>
+    </div>
+</body>
+</html> 

@@ -1,0 +1,42 @@
+/* Style riêng cho trang create-product */
+.bg-content {
+    background: #F3F6F9;
+}
+#productName, #supplier, #category, #quantityPerUnit, #unitPrice, #description {
+    background: #fff;
+}
+#productImage[type='file'] {
+    background: #fff;
+    border: 1px solid #ced4da;
+    padding: 6px 8px;
+}
+@media (max-width: 768px) {
+    main, .bg-content {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+    .form-control, .form-select {
+        font-size: 0.98rem;
+        padding: 8px 10px;
+    }
+    .btn {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+    h1 {
+        font-size: 1.3rem;
+    }
+}
+@media (max-width: 480px) {
+    .form-control, .form-select {
+        font-size: 0.92rem;
+        padding: 7px 8px;
+    }
+    .btn {
+        font-size: 0.95rem;
+        padding: 7px 10px;
+    }
+    h1 {
+        font-size: 1.1rem;
+    }
+} 

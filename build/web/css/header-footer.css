@@ -1,0 +1,143 @@
+.header-footer {
+    background-color: #2B49C2 !important;
+}
+.header-footer .navbar-brand,
+.header-footer .nav-link,
+.header-footer .navbar-text,
+.header-footer .btn-outline-light {
+    color: #fff !important;
+}
+.header-footer .btn-light {
+    color: #2B49C2 !important;
+    background: #fff !important;
+}
+
+.header-footer .btn-outline-light:hover, .header-footer .btn-outline-light:focus {
+    background-color: #fff !important;
+    color: #2B49C2 !important;
+    border-color: #fff !important;
+    box-shadow: 0 0 0 0.15rem rgba(43,73,194,0.15);
+}
+
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+.bg-content {
+    flex: 1 0 auto;
+    min-height: 0;
+}
+footer.header-footer {
+    margin-top: auto;
+}
+
+/* Shopping Cart Icon Styles */
+.cart-icon {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 38px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.cart-icon i {
+    font-size: 1.1rem;
+    color: #2B49C2;
+    transition: color 0.3s ease;
+}
+
+.cart-icon:hover i {
+    color: #2B49C2 !important;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #2B49C2;
+    animation: pulse 2s infinite;
+    transition: border-color 0.3s ease;
+}
+
+.cart-icon:hover .cart-badge {
+    border-color: #fff;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Cart Notification */
+.cart-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 1000;
+    animation: slideInRight 0.3s ease-out;
+    font-weight: 500;
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .cart-icon {
+        min-width: 35px;
+        height: 35px;
+    }
+
+    .cart-icon i {
+        font-size: 1rem;
+    }
+
+    .cart-badge {
+        width: 18px;
+        height: 18px;
+        font-size: 0.7rem;
+    }
+
+    .cart-notification {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        text-align: center;
+    }
+}

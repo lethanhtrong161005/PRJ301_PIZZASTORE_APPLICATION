@@ -1,0 +1,50 @@
+/* Style riêng cho trang register */
+.bg-login {
+    background: #F3F6F9;
+    min-height: 100vh;
+}
+
+.bg-white {
+    background: #fff !important;
+}
+
+main {
+    font-size: 0.95rem; /* Làm nhỏ chữ toàn bộ trong main content */
+}
+
+@media (max-width: 768px) {
+    main, .bg-login {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+
+    .form-control, .form-select {
+        font-size: 0.92rem; /* giảm nhẹ hơn nữa cho thiết bị nhỏ */
+        padding: 8px 10px;
+    }
+
+    .btn {
+        font-size: 0.98rem;
+        padding: 8px 16px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-control, .form-select {
+        font-size: 0.9rem;
+        padding: 7px 8px;
+    }
+
+    .btn {
+        font-size: 0.93rem;
+        padding: 7px 10px;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+}

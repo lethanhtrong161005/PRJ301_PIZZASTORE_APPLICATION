@@ -1,0 +1,133 @@
+/* Style riêng cho categories.html */
+.add-green {
+    background-color: #74B666 !important;
+    color: #fff !important;
+    border: none;
+}
+.add-green:hover, .add-green:focus {
+    background-color: #5fa04f !important;
+    color: #fff !important;
+}
+
+/* Categories specific styles */
+.status-active {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.status-inactive {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.edit-mode input, .edit-mode select {
+    width: 100%;
+    padding: 4px 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.save-btn, .cancel-btn {
+    padding: 2px 8px;
+    font-size: 12px;
+}
+
+/* Status checkbox styling */
+.status-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.status-checkbox:checked {
+    accent-color: #28a745;
+}
+
+.status-label {
+    margin-left: 8px;
+    font-weight: bold;
+}
+
+.status-checkbox:checked + .status-label {
+    color: #28a745;
+}
+
+.status-checkbox:not(:checked) + .status-label {
+    color: #dc3545;
+}
+
+/* Table styling */
+.table th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Form controls in edit mode */
+.edit-mode .form-control {
+    font-size: 14px;
+}
+
+.edit-mode .form-select {
+    font-size: 14px;
+}
+
+/* Button styling */
+.btn-sm {
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+.edit-btn {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.edit-btn:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+.save-btn {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.save-btn:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+.cancel-btn {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.cancel-btn:hover {
+    background-color: #5a6268;
+    border-color: #545b62;
+}
+
+input.form-check-input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-top: 4px;
+}

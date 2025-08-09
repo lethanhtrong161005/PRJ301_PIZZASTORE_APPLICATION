@@ -1,0 +1,79 @@
+/* Style riêng cho trang login */
+.bg-login {
+    background: #F3F6F9;
+    min-height: 100vh;
+}
+.bg-white {
+    background: #fff !important;
+}
+@media (max-width: 768px) {
+    main, .bg-login {
+        padding-left: 8px !important;
+        padding-right: 8px !important;
+    }
+    .form-control {
+        font-size: 0.98rem;
+        padding: 8px 10px;
+    }
+    .btn {
+        font-size: 1rem;
+        padding: 8px 16px;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+}
+@media (max-width: 480px) {
+    .form-control {
+        font-size: 0.92rem;
+        padding: 7px 8px;
+    }
+    .btn {
+        font-size: 0.95rem;
+        padding: 7px 10px;
+    }
+    h2 {
+        font-size: 1.1rem;
+    }
+}
+
+
+.form-control,
+.form-select {
+    font-size: 0.9rem; 
+    padding: 8px 10px;
+}
+
+
+.form-control::placeholder,
+.form-select::placeholder {
+    font-size: 0.85rem;
+    color: #888; 
+}
+
+/* Responsive cho màn nhỏ */
+@media (max-width: 768px) {
+    .form-control,
+    .form-select {
+        font-size: 0.85rem;
+        padding: 7px 9px;
+    }
+
+    .form-control::placeholder,
+    .form-select::placeholder {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-control,
+    .form-select {
+        font-size: 0.82rem;
+        padding: 6px 8px;
+    }
+
+    .form-control::placeholder,
+    .form-select::placeholder {
+        font-size: 0.75rem;
+    }
+}

@@ -1,0 +1,9 @@
+.add-green {
+    background-color: #74B666 !important;
+    color: #fff !important;
+    border: none;
+}
+.add-green:hover, .add-green:focus {
+    background-color: #5fa04f !important;
+    color: #fff !important;
+} 

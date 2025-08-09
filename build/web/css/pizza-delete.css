@@ -1,0 +1,12 @@
+/* Tái sử dụng style từ pizza-detail.css */
+@import url('pizza-detail.css');
+
+/* Style riêng cho trang xác nhận xoá */
+#deleteBtn {
+    box-shadow: 0 2px 8px rgba(220,53,69,0.15);
+    transition: background 0.2s, box-shadow 0.2s;
+}
+#deleteBtn:hover {
+    background: #c82333;
+    box-shadow: 0 4px 16px rgba(220,53,69,0.25);
+} 
